@@ -17,6 +17,7 @@ The lab is intentionally heterogeneous. A forecasting foundation model, a local 
 | [CLI-Anything](labs/cli-anything/) | Agent tooling and CLI-based software control | Planned |
 | [Colibri](labs/colibri/) | Existing public playground | External lab |
 | [Mamba](labs/mamba/) | Existing public playground | External lab |
+| [Neuralese Lab](labs/neuralese/) | Latent agent communication, protocol interoperability, Human Neuralese Proxy and offline BCI research | Proposed; NEU-000 source and feasibility review pending |
 
 ## Principles
 
