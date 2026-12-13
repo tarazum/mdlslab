@@ -1,0 +1,302 @@
+{
+  "prose/all/conflict": {
+    "n": 12,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 12,
+    "abstain": 0,
+    "answer": 7,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/all/full": {
+    "n": 24,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 24,
+    "abstain": 0,
+    "answer": 20,
+    "facts": 7,
+    "joint": 0
+  },
+  "prose/all/missing": {
+    "n": 12,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 12,
+    "abstain": 0,
+    "answer": 3,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/joined/conflict": {
+    "n": 3,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 3,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/joined/full": {
+    "n": 6,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 6,
+    "abstain": 0,
+    "answer": 6,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/joined/missing": {
+    "n": 3,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 2,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/limits/conflict": {
+    "n": 3,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 1,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/limits/full": {
+    "n": 6,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 6,
+    "abstain": 0,
+    "answer": 5,
+    "facts": 4,
+    "joint": 0
+  },
+  "prose/limits/missing": {
+    "n": 3,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 0,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/records/conflict": {
+    "n": 3,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 2,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/records/full": {
+    "n": 6,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 6,
+    "abstain": 0,
+    "answer": 5,
+    "facts": 3,
+    "joint": 0
+  },
+  "prose/records/missing": {
+    "n": 3,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 1,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/versions/conflict": {
+    "n": 3,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 1,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/versions/full": {
+    "n": 6,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 6,
+    "abstain": 0,
+    "answer": 4,
+    "facts": 0,
+    "joint": 0
+  },
+  "prose/versions/missing": {
+    "n": 3,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 0,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/all/conflict": {
+    "n": 12,
+    "invalid": 7,
+    "errors": 0,
+    "valid": 5,
+    "abstain": 0,
+    "answer": 3,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/all/full": {
+    "n": 24,
+    "invalid": 7,
+    "errors": 0,
+    "valid": 17,
+    "abstain": 0,
+    "answer": 16,
+    "facts": 1,
+    "joint": 0
+  },
+  "structured/all/missing": {
+    "n": 12,
+    "invalid": 4,
+    "errors": 0,
+    "valid": 8,
+    "abstain": 1,
+    "answer": 2,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/joined/conflict": {
+    "n": 3,
+    "invalid": 2,
+    "errors": 0,
+    "valid": 1,
+    "abstain": 0,
+    "answer": 1,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/joined/full": {
+    "n": 6,
+    "invalid": 1,
+    "errors": 0,
+    "valid": 5,
+    "abstain": 0,
+    "answer": 5,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/joined/missing": {
+    "n": 3,
+    "invalid": 0,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 1,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/limits/conflict": {
+    "n": 3,
+    "invalid": 2,
+    "errors": 0,
+    "valid": 1,
+    "abstain": 0,
+    "answer": 1,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/limits/full": {
+    "n": 6,
+    "invalid": 1,
+    "errors": 0,
+    "valid": 5,
+    "abstain": 0,
+    "answer": 4,
+    "facts": 1,
+    "joint": 0
+  },
+  "structured/limits/missing": {
+    "n": 3,
+    "invalid": 1,
+    "errors": 0,
+    "valid": 2,
+    "abstain": 0,
+    "answer": 0,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/records/conflict": {
+    "n": 3,
+    "invalid": 1,
+    "errors": 0,
+    "valid": 2,
+    "abstain": 0,
+    "answer": 1,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/records/full": {
+    "n": 6,
+    "invalid": 3,
+    "errors": 0,
+    "valid": 3,
+    "abstain": 0,
+    "answer": 3,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/records/missing": {
+    "n": 3,
+    "invalid": 1,
+    "errors": 0,
+    "valid": 2,
+    "abstain": 1,
+    "answer": 1,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/versions/conflict": {
+    "n": 3,
+    "invalid": 2,
+    "errors": 0,
+    "valid": 1,
+    "abstain": 0,
+    "answer": 0,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/versions/full": {
+    "n": 6,
+    "invalid": 2,
+    "errors": 0,
+    "valid": 4,
+    "abstain": 0,
+    "answer": 4,
+    "facts": 0,
+    "joint": 0
+  },
+  "structured/versions/missing": {
+    "n": 3,
+    "invalid": 2,
+    "errors": 0,
+    "valid": 1,
+    "abstain": 0,
+    "answer": 0,
+    "facts": 0,
+    "joint": 0
+  }
+}
