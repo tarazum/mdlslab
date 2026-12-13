@@ -53,3 +53,20 @@ OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 HF_HUB_OFFLINE=1 \
 ```
 
 No paid API, local user computer, production endpoint or third-party user data was used. No tensors or model weights are published.
+
+## Quality gate with a second checkpoint
+
+Tested the original frozen 24-note inventory fixture without changing prompts or answers, using [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) (`7ae557604adf67be50417f59c2c2f167def9a775`). Text-only accuracy: **24/24 direct, 11/24 two-hop**; threshold set before inference: ≥18/24 on both. See [qwen-text-gate.json](qwen-text-gate.json).
+The gate did not pass, so no Qwen latent arm was run. The unchanged 11/24 two-hop score is below the balanced no-note result of 12/24 in the previous experiment. Do not infer cross-model or multi-step latent quality from these measurements.
+ 
+### Reproduce the Qwen quality gate
+
+Use the verified pinned CPU environment and the frozen output of the three-role fixture (the prior runner's `write.json` and `text-only-control/`). No prompt changes, chat-template changes, or new examples were introduced; this tests this exact harness rather than any checkpoint's best achievable quality.
+
+```bash
+bash fetch-qwen.sh /path/to/work
+bash quality.sh /path/to/venv/bin/python /path/to/three-role/source \
+  /path/to/frozen/measurement /path/to/work/qwen /path/to/new-quality-output
+```
+
+The text gate is computed first; only a passing model is used in the alternate KV, swapped and empty arms. The model manifest verifies the downloaded files. The prior workdir need not be shared with the public repo.
