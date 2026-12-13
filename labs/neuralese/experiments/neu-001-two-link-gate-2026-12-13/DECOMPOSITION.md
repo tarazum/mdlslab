@@ -1,0 +1,3 @@
+# Exploratory text decomposition control
+
+Added after the 0.5B one-shot result, before running this new arm. Reuse the frozen fixture, not a blind held-out model selection claim. If a two-link question is too hard, ask the same checkpoint two one-link questions. Pass **only the first model's chosen badge** to the second prompt. The second prompt sees the badge-to-color table, not the first link table or correct badge. Correct-badge oracle is a clearly separated diagnostic only; it is not a system score. Report all scores and how often swapping the link changes the final answer. This tests whether observable structured handoff is a strong text comparator, not latency across deployed agents.

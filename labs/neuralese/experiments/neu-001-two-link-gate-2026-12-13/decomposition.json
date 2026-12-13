@@ -1,0 +1,8 @@
+{
+  "n": 32,
+  "hop1": 14,
+  "chain": 16,
+  "hop2_given_correct_input": 18,
+  "swap_changes": 0,
+  "total_median_ms": 1076.6489214999524
+}

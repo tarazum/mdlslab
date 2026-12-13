@@ -138,10 +138,13 @@ def benchmark(args):
                     start=perf_counter()
                     pairs=state(run(source))
                     data=save({f"{i}.{j}":v.contiguous() for i,pr in enumerate(pairs) for j,v in enumerate(pr)})
-                    if len(data)>16*1024**2:
+                    if source.numel()>256 or len(data)>64*1024**2:
                         raise ValueError("cache size")
                     raw=load(data)
                     carried=[(raw[f"{i}.0"],raw[f"{i}.1"]) for i in range(len(pairs))]
+                    for candidate,original in zip(carried,pairs):
+                        if any(a.shape!=b.shape or a.dtype!=torch.float32 for a,b in zip(candidate,original)):
+                            raise ValueError("cache metadata")
                     scored=run(tail,restore(carried)).logits
                     add(row,arm,scored,start,size=len(data),reference=text[0,-1,allowed(row)] if arm=="kv" else None)
             elif args.stage=="steps":
