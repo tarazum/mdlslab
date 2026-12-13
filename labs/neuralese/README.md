@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposed, 2026-12-11. Research direction opened; no local experiments or validated protocol implementation yet. Priority recommendation: P0 source and feasibility review, followed by a small reproducible agent-to-agent experiment. This is a research lab, not a product or a claim of a universal neural language.
+Research direction opened 2026-12-11. The [NEU-000 cloud CPU smoke test](experiments/neu-000-cache-cpu-2026-12-13/) confirms same-checkpoint KV transport and a positive copy control; the small model was at chance on multiple choice. NEU-001, AVP interoperability and Human Neuralese Proxy remain untested. This is not a universal neural language.
 
 ## Vision
 
@@ -110,4 +110,4 @@ Follow [mdlslab architecture](../../docs/architecture.md) and [shared agent reso
 
 ## Next agent handoff
 
-Begin NEU-000. Read the primary sources and upstream instructions, verify all links/versions/licenses, identify a small runnable same-model path and produce a public-safe feasibility report with exact dependencies, resource estimates, proposed controls and stop criteria. Distinguish published claims, observed implementation facts and untested hypotheses. If feasible, preregister NEU-001 and run a minimal smoke test using resource coordination. Do not claim execution or success until artifacts demonstrate it. Record a concise human-readable summary alongside machine-readable evidence, including negative results and recommended next gate. Do not create a new repository or fork merely to start this research.
+Continue NEU-000 source and feasibility review, using the recorded cache smoke test as the engineering control. Read the primary sources and upstream instructions, verify all links/versions/licenses, identify a small runnable same-model path and produce a public-safe feasibility report with exact dependencies, resource estimates, proposed controls and stop criteria. Distinguish published claims, observed implementation facts and untested hypotheses. If feasible, preregister NEU-001 and run a minimal smoke test using resource coordination. Do not claim execution or success until artifacts demonstrate it. Record a concise human-readable summary alongside machine-readable evidence, including negative results and recommended next gate. Do not create a new repository or fork merely to start this research.

@@ -1,0 +1,1073 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "n": 24,
+  "matched_answers": 24,
+  "swapped_choice_changes": 0,
+  "max_all_vocab_logit_abs_diff": 0.0,
+  "max_all_vocab_diff_by_case": {
+    "00": 0.0,
+    "01": 0.0,
+    "02": 0.0,
+    "03": 0.0,
+    "04": 0.0,
+    "05": 0.0,
+    "06": 0.0,
+    "07": 0.0,
+    "08": 0.0,
+    "09": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "15": 0.0,
+    "16": 0.0,
+    "17": 0.0,
+    "18": 0.0,
+    "19": 0.0,
+    "20": 0.0,
+    "21": 0.0,
+    "22": 0.0,
+    "23": 0.0
+  },
+  "med_text_bytes": 95.0,
+  "med_cache_bytes": 1110696.0,
+  "med_source_prefill_ms": 109.2660290000822,
+  "med_packet_write_ms": 2.3142899999584188,
+  "arms": {
+    "text": {
+      "correct": 12,
+      "median_receive_ms": 154.07993899998473
+    },
+    "cache": {
+      "correct": 12,
+      "median_receive_ms": 94.42359800004851
+    },
+    "swap": {
+      "correct": 12,
+      "median_receive_ms": 102.37921399993866
+    },
+    "empty": {
+      "correct": 12,
+      "median_receive_ms": 91.55514899998707
+    }
+  },
+  "runs": {
+    "send": {
+      "stage": "send",
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.27.1",
+      "safetensors": "0.8.0",
+      "model_load_s": 1.5228483690000303,
+      "rows": [
+        {
+          "id": "00",
+          "prefix_tokens": 24,
+          "text_bytes": 93,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.12442306499997358,
+          "pack_s": 0.007066535000035401
+        },
+        {
+          "id": "01",
+          "prefix_tokens": 24,
+          "text_bytes": 93,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.1076668719999816,
+          "pack_s": 0.002799027000037313
+        },
+        {
+          "id": "02",
+          "prefix_tokens": 24,
+          "text_bytes": 96,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.11839255499990031,
+          "pack_s": 0.0023242650000838694
+        },
+        {
+          "id": "03",
+          "prefix_tokens": 24,
+          "text_bytes": 96,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.133351492000088,
+          "pack_s": 0.0021454869998933646
+        },
+        {
+          "id": "04",
+          "prefix_tokens": 24,
+          "text_bytes": 97,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.10242711499995494,
+          "pack_s": 0.002209693000054358
+        },
+        {
+          "id": "05",
+          "prefix_tokens": 24,
+          "text_bytes": 97,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.12336556000002474,
+          "pack_s": 0.0021872589999247793
+        },
+        {
+          "id": "06",
+          "prefix_tokens": 24,
+          "text_bytes": 95,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.0996439210000517,
+          "pack_s": 0.002547129999925346
+        },
+        {
+          "id": "07",
+          "prefix_tokens": 24,
+          "text_bytes": 95,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.0984279689999994,
+          "pack_s": 0.0023142899999584188
+        },
+        {
+          "id": "08",
+          "prefix_tokens": 24,
+          "text_bytes": 94,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.09879418699995313,
+          "pack_s": 0.002544636000038736
+        },
+        {
+          "id": "09",
+          "prefix_tokens": 24,
+          "text_bytes": 94,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.10165287400002398,
+          "pack_s": 0.002142952999975023
+        },
+        {
+          "id": "10",
+          "prefix_tokens": 24,
+          "text_bytes": 96,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.10190564200001972,
+          "pack_s": 0.002792967999994289
+        },
+        {
+          "id": "11",
+          "prefix_tokens": 24,
+          "text_bytes": 96,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.10082853799997338,
+          "pack_s": 0.0023589869999796065
+        },
+        {
+          "id": "12",
+          "prefix_tokens": 24,
+          "text_bytes": 95,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.13391315399996984,
+          "pack_s": 0.0019441550000465213
+        },
+        {
+          "id": "13",
+          "prefix_tokens": 24,
+          "text_bytes": 95,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.13689682700010053,
+          "pack_s": 0.0020342999999911626
+        },
+        {
+          "id": "14",
+          "prefix_tokens": 24,
+          "text_bytes": 93,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.10823887900005502,
+          "pack_s": 0.002310794999971222
+        },
+        {
+          "id": "15",
+          "prefix_tokens": 24,
+          "text_bytes": 93,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.10031244300000708,
+          "pack_s": 0.004045716000064203
+        },
+        {
+          "id": "16",
+          "prefix_tokens": 24,
+          "text_bytes": 92,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.09710598699996353,
+          "pack_s": 0.00337532999992618
+        },
+        {
+          "id": "17",
+          "prefix_tokens": 24,
+          "text_bytes": 92,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.11078092999991895,
+          "pack_s": 0.0022421020000820135
+        },
+        {
+          "id": "18",
+          "prefix_tokens": 24,
+          "text_bytes": 98,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.12235238499999923,
+          "pack_s": 0.003191495000010036
+        },
+        {
+          "id": "19",
+          "prefix_tokens": 24,
+          "text_bytes": 98,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.12975275700000566,
+          "pack_s": 0.002090763999945011
+        },
+        {
+          "id": "20",
+          "prefix_tokens": 24,
+          "text_bytes": 94,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.12651533199993992,
+          "pack_s": 0.0022938790000353038
+        },
+        {
+          "id": "21",
+          "prefix_tokens": 24,
+          "text_bytes": 94,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.1308604959999684,
+          "pack_s": 0.0022979259999829083
+        },
+        {
+          "id": "22",
+          "prefix_tokens": 24,
+          "text_bytes": 98,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.13367009899991444,
+          "pack_s": 0.0024973240000463193
+        },
+        {
+          "id": "23",
+          "prefix_tokens": 24,
+          "text_bytes": 98,
+          "cache_bytes": 1110696,
+          "prefill_s": 0.1092660290000822,
+          "pack_s": 0.0024670990000004167
+        }
+      ]
+    },
+    "text": {
+      "stage": "text",
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.27.1",
+      "safetensors": "0.8.0",
+      "model_load_s": 1.7761386060000177,
+      "rows": [
+        {
+          "id": "00",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0003993990000026315,
+          "forward_s": 0.190363638000008
+        },
+        {
+          "id": "01",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.00031297900000026857,
+          "forward_s": 0.16614228699995692
+        },
+        {
+          "id": "02",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.00030717100003130327,
+          "forward_s": 0.12880711200000405
+        },
+        {
+          "id": "03",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.00030251300006511883,
+          "forward_s": 0.1584315320000087
+        },
+        {
+          "id": "04",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0005130990000452584,
+          "forward_s": 0.1574670629998991
+        },
+        {
+          "id": "05",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0003343409999843061,
+          "forward_s": 0.14765889099999185
+        },
+        {
+          "id": "06",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0003049069999860876,
+          "forward_s": 0.15377503199999865
+        },
+        {
+          "id": "07",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.000332397999954992,
+          "forward_s": 0.16828726100004587
+        },
+        {
+          "id": "08",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0003682710000703082,
+          "forward_s": 0.18258522799999355
+        },
+        {
+          "id": "09",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.00034582799992222135,
+          "forward_s": 0.20843825400004334
+        },
+        {
+          "id": "10",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.00040817100000367645,
+          "forward_s": 0.13798623200000293
+        },
+        {
+          "id": "11",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.00038323399996897933,
+          "forward_s": 0.15668878400003905
+        },
+        {
+          "id": "12",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.00031586299996888556,
+          "forward_s": 0.20407252799998332
+        },
+        {
+          "id": "13",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0003367550000348274,
+          "forward_s": 0.1298932119999563
+        },
+        {
+          "id": "14",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.00037132599993583426,
+          "forward_s": 0.13456656900007147
+        },
+        {
+          "id": "15",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.00031008400003429415,
+          "forward_s": 0.19009392400005254
+        },
+        {
+          "id": "16",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0002994189999299124,
+          "forward_s": 0.12141045600003508
+        },
+        {
+          "id": "17",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0003499740000734164,
+          "forward_s": 0.13424546799990367
+        },
+        {
+          "id": "18",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0003843670000378552,
+          "forward_s": 0.11936564899997393
+        },
+        {
+          "id": "19",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0003278309999359408,
+          "forward_s": 0.12898522199998297
+        },
+        {
+          "id": "20",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0003012919999036967,
+          "forward_s": 0.12509460800004035
+        },
+        {
+          "id": "21",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.00027237800009061175,
+          "forward_s": 0.13796061699997608
+        },
+        {
+          "id": "22",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.00032107099991662835,
+          "forward_s": 0.17317476600010195
+        },
+        {
+          "id": "23",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.00038967399996181484,
+          "forward_s": 0.17782244300008188
+        }
+      ]
+    },
+    "cache": {
+      "stage": "cache",
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.27.1",
+      "safetensors": "0.8.0",
+      "model_load_s": 1.6670404600000666,
+      "rows": [
+        {
+          "id": "00",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.005305602000021281,
+          "forward_s": 0.1073128140000108
+        },
+        {
+          "id": "01",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.003567389999943771,
+          "forward_s": 0.09481895099997928
+        },
+        {
+          "id": "02",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.002192763000039122,
+          "forward_s": 0.0930844149999075
+        },
+        {
+          "id": "03",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0034158639999759544,
+          "forward_s": 0.09504551999998512
+        },
+        {
+          "id": "04",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0021777000000611224,
+          "forward_s": 0.08579323999992994
+        },
+        {
+          "id": "05",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0019979909999392476,
+          "forward_s": 0.0922515970000859
+        },
+        {
+          "id": "06",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.002049207000027309,
+          "forward_s": 0.086875948999932
+        },
+        {
+          "id": "07",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0021013599999832877,
+          "forward_s": 0.10191679299998668
+        },
+        {
+          "id": "08",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0022301430000197797,
+          "forward_s": 0.10628047000000151
+        },
+        {
+          "id": "09",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0019124060000876852,
+          "forward_s": 0.08510268800000631
+        },
+        {
+          "id": "10",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0019604979999030547,
+          "forward_s": 0.08485957300001701
+        },
+        {
+          "id": "11",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0018200279999973645,
+          "forward_s": 0.0893707650000124
+        },
+        {
+          "id": "12",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0018608689999837225,
+          "forward_s": 0.08225459900006626
+        },
+        {
+          "id": "13",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.001916452999921603,
+          "forward_s": 0.09110321100001784
+        },
+        {
+          "id": "14",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0035597950000010314,
+          "forward_s": 0.0925892190000468
+        },
+        {
+          "id": "15",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0019511340000235577,
+          "forward_s": 0.08432886799994321
+        },
+        {
+          "id": "16",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.002179545999979382,
+          "forward_s": 0.09224405200006913
+        },
+        {
+          "id": "17",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0021453450000308294,
+          "forward_s": 0.09513373300001149
+        },
+        {
+          "id": "18",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0018942589999824122,
+          "forward_s": 0.08849948900001436
+        },
+        {
+          "id": "19",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0023263859999360648,
+          "forward_s": 0.11228899700006423
+        },
+        {
+          "id": "20",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.004017440999973587,
+          "forward_s": 0.09635719600009907
+        },
+        {
+          "id": "21",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.00190448400007881,
+          "forward_s": 0.09062235199996849
+        },
+        {
+          "id": "22",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.003315870000051291,
+          "forward_s": 0.09546667200004322
+        },
+        {
+          "id": "23",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.004005042999892794,
+          "forward_s": 0.09817543200006185
+        }
+      ]
+    },
+    "swap": {
+      "stage": "swap",
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.27.1",
+      "safetensors": "0.8.0",
+      "model_load_s": 1.5350605739999992,
+      "rows": [
+        {
+          "id": "00",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0037898770000310833,
+          "forward_s": 0.1409773130000076
+        },
+        {
+          "id": "01",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0036811549999811177,
+          "forward_s": 0.14529732899995906
+        },
+        {
+          "id": "02",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.00258451199999854,
+          "forward_s": 0.11560584900007598
+        },
+        {
+          "id": "03",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.001970131999996738,
+          "forward_s": 0.0902197170000818
+        },
+        {
+          "id": "04",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0019715529999757564,
+          "forward_s": 0.09328673200002413
+        },
+        {
+          "id": "05",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0019033620000072915,
+          "forward_s": 0.08993375900001865
+        },
+        {
+          "id": "06",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.001999185000045145,
+          "forward_s": 0.0872465639999973
+        },
+        {
+          "id": "07",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.002117262000069786,
+          "forward_s": 0.0881192199999532
+        },
+        {
+          "id": "08",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0018796360000123968,
+          "forward_s": 0.08836480899992694
+        },
+        {
+          "id": "09",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.001876770999956534,
+          "forward_s": 0.09608608600001389
+        },
+        {
+          "id": "10",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0023561699999845587,
+          "forward_s": 0.1178392750000512
+        },
+        {
+          "id": "11",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.002451622999956271,
+          "forward_s": 0.09773565700004383
+        },
+        {
+          "id": "12",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0021337870000479597,
+          "forward_s": 0.10337772000002587
+        },
+        {
+          "id": "13",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.002159996000045794,
+          "forward_s": 0.12008571900003062
+        },
+        {
+          "id": "14",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.00230198899998868,
+          "forward_s": 0.11816536200001337
+        },
+        {
+          "id": "15",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0024247220000006564,
+          "forward_s": 0.10239494799998283
+        },
+        {
+          "id": "16",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0019095499999366439,
+          "forward_s": 0.10046966400000201
+        },
+        {
+          "id": "17",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0021109929999738597,
+          "forward_s": 0.1015548589999753
+        },
+        {
+          "id": "18",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0021550379999553115,
+          "forward_s": 0.10271175200000471
+        },
+        {
+          "id": "19",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.001985685000022386,
+          "forward_s": 0.09259318299996266
+        },
+        {
+          "id": "20",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0024632710000105362,
+          "forward_s": 0.12080998400006138
+        },
+        {
+          "id": "21",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.0023989540000002307,
+          "forward_s": 0.11799209400010113
+        },
+        {
+          "id": "22",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.0024962990000858554,
+          "forward_s": 0.09189166199996635
+        },
+        {
+          "id": "23",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 0.001827257000059035,
+          "forward_s": 0.0846032939999759
+        }
+      ]
+    },
+    "empty": {
+      "stage": "empty",
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.27.1",
+      "safetensors": "0.8.0",
+      "model_load_s": 1.3549621750000824,
+      "rows": [
+        {
+          "id": "00",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 2.8942999961145688e-05,
+          "forward_s": 0.09320551700000124
+        },
+        {
+          "id": "01",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 2.056000005268288e-05,
+          "forward_s": 0.0868648389999862
+        },
+        {
+          "id": "02",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 1.9328999997014762e-05,
+          "forward_s": 0.0907851040000196
+        },
+        {
+          "id": "03",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 1.962900000762602e-05,
+          "forward_s": 0.08862006999993355
+        },
+        {
+          "id": "04",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 1.938900004461175e-05,
+          "forward_s": 0.08982152999999471
+        },
+        {
+          "id": "05",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 1.9800000018221908e-05,
+          "forward_s": 0.09153534899996885
+        },
+        {
+          "id": "06",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 2.1181999954933417e-05,
+          "forward_s": 0.10421176700003798
+        },
+        {
+          "id": "07",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 2.1191999962866248e-05,
+          "forward_s": 0.08978460500009078
+        },
+        {
+          "id": "08",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 2.0429999949556077e-05,
+          "forward_s": 0.08810710099999142
+        },
+        {
+          "id": "09",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 1.7275999994126323e-05,
+          "forward_s": 0.1098387660000526
+        },
+        {
+          "id": "10",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 2.269399999477173e-05,
+          "forward_s": 0.1061020050000252
+        },
+        {
+          "id": "11",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 2.2564000005331764e-05,
+          "forward_s": 0.0825560170000017
+        },
+        {
+          "id": "12",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 1.9869999960064888e-05,
+          "forward_s": 0.09005679200004124
+        },
+        {
+          "id": "13",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 2.0569999946928874e-05,
+          "forward_s": 0.09145608800008631
+        },
+        {
+          "id": "14",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 1.988999997593055e-05,
+          "forward_s": 0.09076707500003067
+        },
+        {
+          "id": "15",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 2.442699997118325e-05,
+          "forward_s": 0.09193569699993986
+        },
+        {
+          "id": "16",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 0.00010863199997857009,
+          "forward_s": 0.11361638899995796
+        },
+        {
+          "id": "17",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 2.039100002093619e-05,
+          "forward_s": 0.11307434499997271
+        },
+        {
+          "id": "18",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 2.434600003198284e-05,
+          "forward_s": 0.10497268799997528
+        },
+        {
+          "id": "19",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 1.7515999957140593e-05,
+          "forward_s": 0.08990521400005491
+        },
+        {
+          "id": "20",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 1.752700006818486e-05,
+          "forward_s": 0.10621055299998261
+        },
+        {
+          "id": "21",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 2.4155999994945887e-05,
+          "forward_s": 0.09552794199998971
+        },
+        {
+          "id": "22",
+          "answer": "A",
+          "choice": "A",
+          "correct": true,
+          "read_s": 1.824700007091451e-05,
+          "forward_s": 0.09616036900001745
+        },
+        {
+          "id": "23",
+          "answer": "B",
+          "choice": "A",
+          "correct": false,
+          "read_s": 1.971899996533466e-05,
+          "forward_s": 0.09408140400000775
+        }
+      ]
+    }
+  }
+}
