@@ -7,6 +7,7 @@ Active research runs in a private playground repository because the evaluation d
 ## Public experiments
 
 - [Chronos-3 Mini vs TimesFM 2.5 on scheduled events (CPU, synthetic data)](experiments/chronos-3-mini-cpu-2026-12-13/) · 2026-12-13
+- [Chronos-3 Mini vs regression on post-cutoff Jersey City bike demand](experiments/chronos-citi-jc-2026-12-13/) · 2026-12-13
 
 ## Why this lab exists
 
