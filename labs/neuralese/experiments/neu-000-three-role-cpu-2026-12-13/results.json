@@ -1,0 +1,55 @@
+{
+  "writer_revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "bridge_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "groups": {
+    "direct": {
+      "n": 24,
+      "text": {
+        "correct": 17,
+        "receiver_ms": 277.49178350006787
+      },
+      "latent": {
+        "correct": 17,
+        "receiver_ms": 120.66400449987214
+      },
+      "swap": {
+        "correct": 7,
+        "receiver_ms": 106.43695499993555
+      },
+      "empty": {
+        "correct": 12,
+        "receiver_ms": 87.44980400001623
+      },
+      "agreements": 24,
+      "swap_changed": 10,
+      "label_logit_max_abs": 0.0
+    },
+    "two_hop": {
+      "n": 24,
+      "text": {
+        "correct": 11,
+        "receiver_ms": 279.9659544998576
+      },
+      "latent": {
+        "correct": 11,
+        "receiver_ms": 121.65487549998488
+      },
+      "swap": {
+        "correct": 13,
+        "receiver_ms": 108.11512300006143
+      },
+      "empty": {
+        "correct": 12,
+        "receiver_ms": 91.3067355000976
+      },
+      "agreements": 24,
+      "swap_changed": 6,
+      "label_logit_max_abs": 0.0
+    }
+  },
+  "transfer_median": {
+    "text_bytes": 84.0,
+    "kv_bytes": 4451576.0,
+    "encoder_ms": 217.27955449989622
+  }
+}

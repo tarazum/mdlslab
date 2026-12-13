@@ -2,7 +2,7 @@
 
 ## Status
 
-Research direction opened 2026-12-11. The [NEU-000 cloud CPU smoke test](experiments/neu-000-cache-cpu-2026-12-13/) confirms same-checkpoint KV transport and a positive copy control; the small model was at chance on multiple choice. NEU-001, AVP interoperability and Human Neuralese Proxy remain untested. This is not a universal neural language.
+Research direction opened 2026-12-11. The [NEU-000 cloud CPU smoke test](experiments/neu-000-cache-cpu-2026-12-13/) confirms same-checkpoint KV transport and a positive copy control; the small model was at chance on multiple choice. A [three-role CPU follow-up](experiments/neu-000-three-role-cpu-2026-12-13/) confirms text-to-KV-to-answer parity on a controlled suite, but not two-hop reasoning or an efficiency gain. Full NEU-001, AVP interoperability and Human Neuralese Proxy remain untested. This is not a universal neural language.
 
 ## Vision
 
