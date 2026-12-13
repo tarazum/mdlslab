@@ -4,6 +4,10 @@
 
 Active research runs in a private playground repository because the evaluation data comes from non-public projects. This public lab records the direction; sanitized methodology and results will be published here once the evaluation reaches its verdict.
 
+## Public experiments
+
+- [Chronos-3 Mini vs TimesFM 2.5 on scheduled events (CPU, synthetic data)](experiments/chronos-3-mini-cpu-2026-12-13/) · 2026-12-13
+
 ## Why this lab exists
 
 Evaluate Google's TimesFM family for practical time-series forecasting and determine where a pretrained foundation model adds value over simple statistical and domain-specific baselines.
