@@ -1,0 +1,128 @@
+{
+  "model": "qwen3-4b-instruct-2507-q4km",
+  "signature": "ee9a44654338e693d6a28c997d0cfd9bc9816c414b7c172a722bec5d8776fa34",
+  "sample": [
+    {
+      "id": "5add61d65542995b365fab21",
+      "row_idx": 47
+    },
+    {
+      "id": "5adf37a95542995ec70e8f97",
+      "row_idx": 26
+    },
+    {
+      "id": "5a722b8655429971e9dc9329",
+      "row_idx": 25
+    },
+    {
+      "id": "5ae005b555429942ec259bec",
+      "row_idx": 86
+    },
+    {
+      "id": "5a8a3e745542996c9b8d5e70",
+      "row_idx": 29
+    },
+    {
+      "id": "5a713ea95542994082a3e6e4",
+      "row_idx": 77
+    },
+    {
+      "id": "5a835478554299123d8c20ed",
+      "row_idx": 88
+    },
+    {
+      "id": "5a7d54165542995f4f402256",
+      "row_idx": 45
+    }
+  ],
+  "summary": {
+    "technical": {
+      "none": {
+        "n": 3,
+        "valid": 3,
+        "correct": 0,
+        "citations_exact": 0,
+        "joint": 0,
+        "abstained": 3,
+        "invalid_citation": 0,
+        "unsupported_correct": 0,
+        "median_ms": 3679.664862000209,
+        "median_prompt_tokens": 166,
+        "median_completion_tokens": 21,
+        "truncated": 0
+      },
+      "full": {
+        "n": 3,
+        "valid": 3,
+        "correct": 3,
+        "citations_exact": 3,
+        "joint": 3,
+        "abstained": 0,
+        "invalid_citation": 0,
+        "unsupported_correct": 0,
+        "median_ms": 7249.65660099997,
+        "median_prompt_tokens": 302,
+        "median_completion_tokens": 33,
+        "truncated": 0
+      },
+      "missing": {
+        "n": 3,
+        "valid": 3,
+        "correct": 0,
+        "citations_exact": 0,
+        "joint": 0,
+        "abstained": 0,
+        "invalid_citation": 0,
+        "unsupported_correct": 0,
+        "median_ms": 6274.332482999853,
+        "median_prompt_tokens": 268,
+        "median_completion_tokens": 34,
+        "truncated": 0
+      }
+    },
+    "hotpot": {
+      "full": {
+        "n": 8,
+        "valid": 8,
+        "correct": 4,
+        "citations_exact": 2,
+        "joint": 0,
+        "abstained": 1,
+        "invalid_citation": 0,
+        "unsupported_correct": 0,
+        "median_ms": 12960.888783499968,
+        "median_prompt_tokens": 781.5,
+        "median_completion_tokens": 20.5,
+        "truncated": 0
+      },
+      "missing": {
+        "n": 8,
+        "valid": 8,
+        "correct": 1,
+        "citations_exact": 0,
+        "joint": 0,
+        "abstained": 4,
+        "invalid_citation": 0,
+        "unsupported_correct": 1,
+        "median_ms": 11280.684801500116,
+        "median_prompt_tokens": 702.5,
+        "median_completion_tokens": 19.0,
+        "truncated": 0
+      },
+      "none": {
+        "n": 8,
+        "valid": 8,
+        "correct": 0,
+        "citations_exact": 0,
+        "joint": 0,
+        "abstained": 8,
+        "invalid_citation": 0,
+        "unsupported_correct": 0,
+        "median_ms": 3341.7547324999077,
+        "median_prompt_tokens": 141.0,
+        "median_completion_tokens": 18.0,
+        "truncated": 0
+      }
+    }
+  }
+}
