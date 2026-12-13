@@ -1,0 +1,33 @@
+{
+  "gate": {
+    "stage": "gate",
+    "model": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "fixture_sha256": "7a0ceeeab7d66145ccce00cf068505764d75cb081f2007f4df1f6cf376dd6fef",
+    "n": 32,
+    "gate": 26,
+    "versions": {
+      "torch": "2.9.1+cpu",
+      "transformers": "5.27.1",
+      "safetensors": "0.8.0"
+    },
+    "summary": {
+      "table": {
+        "correct": 16,
+        "ms_median": 981.2608480000335
+      },
+      "prose": {
+        "correct": 16,
+        "ms_median": 910.0423804999878
+      },
+      "empty": {
+        "correct": 16,
+        "ms_median": 799.9902184999996
+      }
+    },
+    "counterfactual_choice_flips": {
+      "table": 0,
+      "prose": 0,
+      "empty": 0
+    }
+  }
+}

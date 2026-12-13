@@ -2,7 +2,7 @@
 
 ## Status
 
-Research direction opened 2026-12-11. The [NEU-000 cloud CPU smoke test](experiments/neu-000-cache-cpu-2026-12-13/) confirms same-checkpoint KV transport and a positive copy control; the small model was at chance on multiple choice. A [three-role CPU follow-up](experiments/neu-000-three-role-cpu-2026-12-13/) confirms text-to-KV-to-answer parity on a controlled suite, but not two-hop reasoning or an efficiency gain. The [handoff-cost follow-up](experiments/neu-000-handoff-cost-2026-12-13/) compares full local cache costs to a reusable text baseline and models added link latency. Full NEU-001, AVP interoperability and Human Neuralese Proxy remain untested. This is not a universal neural language.
+Research direction opened 2026-12-11. The [NEU-000 cloud CPU smoke test](experiments/neu-000-cache-cpu-2026-12-13/) confirms same-checkpoint KV transport and a positive copy control; the small model was at chance on multiple choice. A [three-role CPU follow-up](experiments/neu-000-three-role-cpu-2026-12-13/) confirms text-to-KV-to-answer parity on a controlled suite, but not two-hop reasoning or an efficiency gain. The [handoff-cost follow-up](experiments/neu-000-handoff-cost-2026-12-13/) compares full local cache costs to a reusable text baseline and models added link latency. A [bounded NEU-001 two-link pilot](experiments/neu-001-two-link-gate-2026-12-13/) checks whether the text baseline responds to counterfactual evidence before testing latent reasoning. Full NEU-001, AVP interoperability and Human Neuralese Proxy remain untested. This is not a universal neural language.
 
 ## Vision
 
