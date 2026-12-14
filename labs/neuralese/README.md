@@ -6,6 +6,8 @@ Research direction opened 2026-12-11. The [NEU-000 cloud CPU smoke test](experim
 
 Prospective work now follows the [experiment protocol v1](EXPERIMENT-PROTOCOL.uk.md) and [evidence/deviation ledger](EXPERIMENT-LEDGER.uk.md). The older roadmap below remains historical background; the registered gates and run manifests govern new evaluations.
 
+The [Neuralese Lab glossary](GLOSSARY.uk.md) distinguishes text exchange, KV-cache transfer, latent steps, latent handoff, and emergent protocols. Use these terms in new reports.
+
 ## Vision
 
 Investigate whether heterogeneous AI systems can exchange useful information in learned representations rather than serializing every intermediate result into human-readable tokens. Explore a complementary Human Neuralese Proxy through which a consenting person can participate in the same communication architecture, initially through ordinary interfaces and eventually, if evidence supports it, through non-invasive brain-computer interfaces (BCIs).
