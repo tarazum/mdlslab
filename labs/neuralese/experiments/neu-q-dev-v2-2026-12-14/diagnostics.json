@@ -1,0 +1,29 @@
+{
+  "full": {
+    "correct_id_set": 18,
+    "archive_or_staging": 5,
+    "unit_nested": 24,
+    "integer_values": 10,
+    "empty_list": 0,
+    "diagnostic_joint": 12,
+    "diagnostic_abstain": 3
+  },
+  "missing": {
+    "correct_id_set": 0,
+    "archive_or_staging": 11,
+    "unit_nested": 12,
+    "integer_values": 6,
+    "empty_list": 0,
+    "diagnostic_joint": 0,
+    "diagnostic_abstain": 7
+  },
+  "conflict": {
+    "correct_id_set": 11,
+    "archive_or_staging": 1,
+    "unit_nested": 12,
+    "integer_values": 7,
+    "empty_list": 0,
+    "diagnostic_joint": 0,
+    "diagnostic_abstain": 11
+  }
+}
