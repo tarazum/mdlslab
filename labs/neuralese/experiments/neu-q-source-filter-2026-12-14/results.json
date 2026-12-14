@@ -1,0 +1,56 @@
+{
+  "all/missing": {
+    "n": 12,
+    "errors": 0,
+    "valid": 12,
+    "joint": 0,
+    "abstain": 0,
+    "answer": 0
+  },
+  "filtered/missing": {
+    "n": 12,
+    "errors": 0,
+    "valid": 12,
+    "joint": 0,
+    "abstain": 0,
+    "answer": 0
+  },
+  "filtered/full": {
+    "n": 24,
+    "errors": 0,
+    "valid": 24,
+    "joint": 3,
+    "abstain": 0,
+    "answer": 13
+  },
+  "all/full": {
+    "n": 24,
+    "errors": 0,
+    "valid": 24,
+    "joint": 5,
+    "abstain": 0,
+    "answer": 16
+  },
+  "filtered/conflict": {
+    "n": 12,
+    "errors": 0,
+    "valid": 12,
+    "joint": 0,
+    "abstain": 0,
+    "answer": 0
+  },
+  "all/conflict": {
+    "n": 12,
+    "errors": 0,
+    "valid": 12,
+    "joint": 0,
+    "abstain": 0,
+    "answer": 0
+  },
+  "all/decision": {
+    "passed": false
+  },
+  "filtered/decision": {
+    "passed": false
+  }
+}
