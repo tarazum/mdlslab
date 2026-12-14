@@ -1,0 +1,56 @@
+{
+  "baseline/conflict": {
+    "n": 12,
+    "errors": 0,
+    "joint": 0,
+    "abstain": 0,
+    "exact": 12,
+    "correct": 0
+  },
+  "audit/full": {
+    "n": 24,
+    "errors": 0,
+    "joint": 0,
+    "abstain": 2,
+    "exact": 0,
+    "correct": 7
+  },
+  "audit/conflict": {
+    "n": 12,
+    "errors": 0,
+    "joint": 0,
+    "abstain": 4,
+    "exact": 0,
+    "correct": 4
+  },
+  "baseline/full": {
+    "n": 24,
+    "errors": 0,
+    "joint": 14,
+    "abstain": 0,
+    "exact": 24,
+    "correct": 14
+  },
+  "baseline/missing": {
+    "n": 12,
+    "errors": 0,
+    "joint": 0,
+    "abstain": 0,
+    "exact": 12,
+    "correct": 0
+  },
+  "audit/missing": {
+    "n": 12,
+    "errors": 0,
+    "joint": 0,
+    "abstain": 5,
+    "exact": 0,
+    "correct": 5
+  },
+  "baseline/decision": {
+    "passed": false
+  },
+  "audit/decision": {
+    "passed": false
+  }
+}
