@@ -1,0 +1,150 @@
+{
+  "qwen35-9b": {
+    "choice/full": {
+      "n": 12,
+      "errors": 0,
+      "valid": 12,
+      "visible": 12,
+      "answer": 8,
+      "joint": 5,
+      "abstain": 1
+    },
+    "free/full": {
+      "n": 12,
+      "errors": 0,
+      "valid": 12,
+      "visible": 7,
+      "answer": 8,
+      "joint": 2,
+      "abstain": 1
+    },
+    "free/archive": {
+      "n": 6,
+      "errors": 0,
+      "valid": 6,
+      "visible": 4,
+      "answer": 1,
+      "joint": 0,
+      "abstain": 1
+    },
+    "choice/archive": {
+      "n": 6,
+      "errors": 0,
+      "valid": 6,
+      "visible": 6,
+      "answer": 1,
+      "joint": 0,
+      "abstain": 1
+    },
+    "choice/conflict": {
+      "n": 6,
+      "errors": 0,
+      "valid": 6,
+      "visible": 6,
+      "answer": 1,
+      "joint": 0,
+      "abstain": 1
+    },
+    "free/conflict": {
+      "n": 6,
+      "errors": 0,
+      "valid": 6,
+      "visible": 3,
+      "answer": 1,
+      "joint": 0,
+      "abstain": 1
+    },
+    "paired/full": {
+      "gain": 3,
+      "loss": 0,
+      "both": 2,
+      "neither": 7
+    },
+    "paired/archive": {
+      "gain": 0,
+      "loss": 0,
+      "both": 1,
+      "neither": 5
+    },
+    "paired/conflict": {
+      "gain": 0,
+      "loss": 0,
+      "both": 1,
+      "neither": 5
+    }
+  },
+  "ministral3-3b": {
+    "choice/full": {
+      "n": 12,
+      "errors": 11,
+      "valid": 1,
+      "visible": 1,
+      "answer": 0,
+      "joint": 0,
+      "abstain": 0
+    },
+    "free/full": {
+      "n": 12,
+      "errors": 11,
+      "valid": 1,
+      "visible": 1,
+      "answer": 0,
+      "joint": 0,
+      "abstain": 0
+    },
+    "free/archive": {
+      "n": 6,
+      "errors": 5,
+      "valid": 1,
+      "visible": 1,
+      "answer": 1,
+      "joint": 0,
+      "abstain": 1
+    },
+    "choice/archive": {
+      "n": 6,
+      "errors": 5,
+      "valid": 1,
+      "visible": 1,
+      "answer": 1,
+      "joint": 0,
+      "abstain": 1
+    },
+    "choice/conflict": {
+      "n": 6,
+      "errors": 6,
+      "valid": 0,
+      "visible": 0,
+      "answer": 0,
+      "joint": 0,
+      "abstain": 0
+    },
+    "free/conflict": {
+      "n": 6,
+      "errors": 6,
+      "valid": 0,
+      "visible": 0,
+      "answer": 0,
+      "joint": 0,
+      "abstain": 0
+    },
+    "paired/full": {
+      "gain": 0,
+      "loss": 0,
+      "both": 0,
+      "neither": 12
+    },
+    "paired/archive": {
+      "gain": 0,
+      "loss": 0,
+      "both": 1,
+      "neither": 5
+    },
+    "paired/conflict": {
+      "gain": 0,
+      "loss": 0,
+      "both": 0,
+      "neither": 6
+    }
+  }
+}
