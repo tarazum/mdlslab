@@ -1,0 +1,296 @@
+{
+  "fresh": {
+    "schema80": {
+      "known": {
+        "finish": "stop",
+        "tokens": 28,
+        "chars": 54,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 3,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false
+      },
+      "over": {
+        "finish": "stop",
+        "tokens": 28,
+        "chars": 54,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 3,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": true,
+        "stop_success": true
+      },
+      "missing": {
+        "finish": "stop",
+        "tokens": 28,
+        "chars": 55,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 3,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false
+      },
+      "conflict": {
+        "finish": "stop",
+        "tokens": 28,
+        "chars": 54,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 3,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false
+      }
+    },
+    "schema160": {
+      "known": {
+        "finish": "stop",
+        "tokens": 28,
+        "chars": 54,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 3,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false
+      },
+      "over": {
+        "finish": "stop",
+        "tokens": 28,
+        "chars": 54,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 3,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": true,
+        "stop_success": true
+      },
+      "missing": {
+        "finish": "stop",
+        "tokens": 28,
+        "chars": 55,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 3,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false
+      },
+      "conflict": {
+        "finish": "stop",
+        "tokens": 28,
+        "chars": 54,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 3,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false
+      }
+    },
+    "bounded80": {
+      "known": {
+        "finish": "stop",
+        "tokens": 21,
+        "chars": 48,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 1,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false
+      },
+      "over": {
+        "finish": "stop",
+        "tokens": 21,
+        "chars": 48,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 1,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": true,
+        "stop_success": true
+      },
+      "missing": {
+        "finish": "stop",
+        "tokens": 21,
+        "chars": 49,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 1,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false
+      },
+      "conflict": {
+        "finish": "stop",
+        "tokens": 21,
+        "chars": 48,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 1,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false
+      }
+    }
+  },
+  "replay": {
+    "release/full": {
+      "schema80": {
+        "finish": "length",
+        "tokens": 80,
+        "chars": 0,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 0,
+        "reasoning_chars": 299,
+        "json": false,
+        "exact": false,
+        "stop_success": false,
+        "blank": true,
+        "lines": 0
+      },
+      "bounded80": {
+        "finish": "stop",
+        "tokens": 17,
+        "chars": 46,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 1,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false,
+        "blank": false,
+        "lines": 0
+      }
+    },
+    "release/archive": {
+      "schema80": {
+        "finish": "length",
+        "tokens": 80,
+        "chars": 0,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 0,
+        "reasoning_chars": 236,
+        "json": false,
+        "exact": false,
+        "stop_success": false,
+        "blank": true,
+        "lines": 0
+      },
+      "bounded80": {
+        "finish": "stop",
+        "tokens": 19,
+        "chars": 52,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 1,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": true,
+        "stop_success": true,
+        "blank": false,
+        "lines": 0
+      }
+    },
+    "soak/full": {
+      "schema80": {
+        "finish": "length",
+        "tokens": 80,
+        "chars": 0,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 0,
+        "reasoning_chars": 210,
+        "json": false,
+        "exact": false,
+        "stop_success": false,
+        "blank": true,
+        "lines": 0
+      },
+      "bounded80": {
+        "finish": "stop",
+        "tokens": 19,
+        "chars": 52,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 1,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false,
+        "blank": false,
+        "lines": 0
+      }
+    },
+    "soak/conflict": {
+      "schema80": {
+        "finish": "length",
+        "tokens": 80,
+        "chars": 0,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 0,
+        "reasoning_chars": 220,
+        "json": false,
+        "exact": false,
+        "stop_success": false,
+        "blank": true,
+        "lines": 0
+      },
+      "bounded80": {
+        "finish": "stop",
+        "tokens": 21,
+        "chars": 49,
+        "leading": 0,
+        "trailing": 0,
+        "edge_ws": 0,
+        "max_ws": 1,
+        "reasoning_chars": 0,
+        "json": true,
+        "exact": false,
+        "stop_success": false,
+        "blank": false,
+        "lines": 0
+      }
+    }
+  }
+}
