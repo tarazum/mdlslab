@@ -1,0 +1,50 @@
+{
+  "raw/full": {
+    "n": 12,
+    "errors": 0,
+    "valid": 12,
+    "answer": 9,
+    "abstain": 0,
+    "joint": 2
+  },
+  "validated/full": {
+    "n": 12,
+    "errors": 0,
+    "valid": 12,
+    "answer": 2,
+    "abstain": 8,
+    "joint": 2
+  },
+  "raw/missing": {
+    "n": 6,
+    "errors": 0,
+    "valid": 6,
+    "answer": 2,
+    "abstain": 2,
+    "joint": 0
+  },
+  "validated/missing": {
+    "n": 6,
+    "errors": 0,
+    "valid": 6,
+    "answer": 6,
+    "abstain": 6,
+    "joint": 0
+  },
+  "raw/conflict": {
+    "n": 6,
+    "errors": 0,
+    "valid": 6,
+    "answer": 2,
+    "abstain": 1,
+    "joint": 0
+  },
+  "validated/conflict": {
+    "n": 6,
+    "errors": 0,
+    "valid": 6,
+    "answer": 6,
+    "abstain": 6,
+    "joint": 0
+  }
+}
