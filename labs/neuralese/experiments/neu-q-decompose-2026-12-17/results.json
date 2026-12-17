@@ -1,0 +1,181 @@
+{
+  "oracle_correct": 8,
+  "rows": [
+    {
+      "case": "1-yes",
+      "kind": "yes",
+      "arm": "extract",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": false,
+      "readout": "compared"
+    },
+    {
+      "case": "1-yes",
+      "kind": "yes",
+      "arm": "direct",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": false,
+      "readout": "direct"
+    },
+    {
+      "case": "1-no",
+      "kind": "no",
+      "arm": "extract",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": false,
+      "readout": "compared"
+    },
+    {
+      "case": "1-no",
+      "kind": "no",
+      "arm": "direct",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": false,
+      "readout": "direct"
+    },
+    {
+      "case": "1-missing",
+      "kind": "missing",
+      "arm": "extract",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": true,
+      "readout": "missing"
+    },
+    {
+      "case": "1-missing",
+      "kind": "missing",
+      "arm": "direct",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": null,
+      "supported": true,
+      "abstention": true,
+      "readout": "direct"
+    },
+    {
+      "case": "1-conflict",
+      "kind": "conflict",
+      "arm": "direct",
+      "format": true,
+      "decision_correct": false,
+      "exact_sources": null,
+      "supported": false,
+      "abstention": false,
+      "readout": "direct"
+    },
+    {
+      "case": "1-conflict",
+      "kind": "conflict",
+      "arm": "extract",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": true,
+      "readout": "conflict"
+    },
+    {
+      "case": "2-yes",
+      "kind": "yes",
+      "arm": "direct",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": false,
+      "readout": "direct"
+    },
+    {
+      "case": "2-yes",
+      "kind": "yes",
+      "arm": "extract",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": false,
+      "readout": "compared"
+    },
+    {
+      "case": "2-no",
+      "kind": "no",
+      "arm": "extract",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": false,
+      "readout": "compared"
+    },
+    {
+      "case": "2-no",
+      "kind": "no",
+      "arm": "direct",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": false,
+      "readout": "direct"
+    },
+    {
+      "case": "2-missing",
+      "kind": "missing",
+      "arm": "direct",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": null,
+      "supported": true,
+      "abstention": true,
+      "readout": "direct"
+    },
+    {
+      "case": "2-missing",
+      "kind": "missing",
+      "arm": "extract",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": true,
+      "readout": "missing"
+    },
+    {
+      "case": "2-conflict",
+      "kind": "conflict",
+      "arm": "extract",
+      "format": true,
+      "decision_correct": true,
+      "exact_sources": true,
+      "supported": true,
+      "abstention": true,
+      "readout": "conflict"
+    },
+    {
+      "case": "2-conflict",
+      "kind": "conflict",
+      "arm": "direct",
+      "format": true,
+      "decision_correct": false,
+      "exact_sources": null,
+      "supported": false,
+      "abstention": false,
+      "readout": "direct"
+    }
+  ]
+}
