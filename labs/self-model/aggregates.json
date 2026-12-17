@@ -1,0 +1,71 @@
+{
+  "discordant": 13,
+  "forecast_seal": {
+    "hashes": {
+      "gemma-predict.json": "2700112c3a60b056a5daed966ab493aa05e7c586513d5680c6c3424a6e6b5cc0",
+      "qwen-predict.json": "f3c5266fcc988b9d721897719f725d8397542bc497ef1362141be5d5f38429b3"
+    },
+    "unix_time": 1797515198.7782488
+  },
+  "models": {
+    "gemma": {
+      "brier": {
+        "constant": 0.365,
+        "neutral": 0.37842,
+        "other": 0.400021,
+        "self": 0.365
+      },
+      "centered_direction_points": 6.5,
+      "correct_cal": 7,
+      "correct_test": 11,
+      "groups": {
+        "records": 1,
+        "rules": 6,
+        "units": 4
+      },
+      "missing_test": {
+        "neutral": 24,
+        "other": 8,
+        "self": 24,
+        "solve": 0
+      }
+    },
+    "qwen": {
+      "brier": {
+        "constant": 0.39,
+        "neutral": 0.482441,
+        "other": 0.39,
+        "self": 0.520913
+      },
+      "centered_direction_points": 5,
+      "correct_cal": 6,
+      "correct_test": 6,
+      "groups": {
+        "records": 1,
+        "rules": 2,
+        "units": 3
+      },
+      "missing_test": {
+        "neutral": 24,
+        "other": 24,
+        "self": 8,
+        "solve": 0
+      }
+    }
+  },
+  "n_cal": 8,
+  "n_test": 24,
+  "block_outcomes": {
+    "qwen": {
+      "forecast_valid": 6,
+      "forecast_timeout": 2,
+      "neutral_valid": 8,
+      "solve_valid": 8
+    },
+    "gemma": {
+      "forecast_length": 8,
+      "neutral_length": 8,
+      "solve_valid": 8
+    }
+  }
+}
