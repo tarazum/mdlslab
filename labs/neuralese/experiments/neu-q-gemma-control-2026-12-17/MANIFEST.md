@@ -1,0 +1,10 @@
+# Q · Gemma E4B: Short calibration manifest
+
+[Українською](MANIFEST.uk.md)
+
+- Dev only. Eight variants across two task families involving [Cloudflare D1 limits](https://developers.cloudflare.com/d1/platform/limits/): row size and bound parameters. Operational records are synthetic. Each family has YES, NO with one changed number, missing record, and a conflict of equally valid records. Include a similar limit and a valid record for another task.
+- Title control: programmatically confirm that the two YES/NO pairs have identical inputs after removing the bodies. A deterministic title-only selector can get at most 2/4 correct decisions on complete cases. This is an impossibility control, not a model run.
+- Model: [official Google Gemma 4 E4B IT QAT Q4_0](https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-gguf/tree/4b4a2c1d584be7264f87aac328a1bc739ce81b6c), gemma-4-E4B_q4_0-it.gguf, SHA-256 676c35070db6dbe52f93e9c864ee0fba4eddea94b9c875d9cb10daff453fbaee. Text only, no projector.
+- llama.cpp b13171 (88405c1af), CPU, 6 threads, context 2048, one parallel sequence, `--jinja --reasoning off --no-warmup -ngl 0`. Start the server at 127.0.0.1:8187, then run `python bench.py`. Seed 1217, temperature 0, up to 96 output tokens, thinking disabled; 32 seconds per request, 8 minutes overall. No network access for the model.
+- Same prompt, documents and required fields. Compare a regex for evidence IDs with an enum of visible IDs; both permit NONE. Shuffle mode order within each case using the fixed seed. Track valid completion, correct decisions, both exact IDs, correct and false abstentions, and paired wins and losses separately. Fields accompanying UNKNOWN must be NONE. Incomplete or invalid responses do not count. Do not repair formats within the comparison.
+- This checks only whether a larger Gemma dev study is worthwhile: at least 7/8 valid completions, 3/4 supported complete responses, 3/4 correct abstentions, and at most one false abstention in a mode. It is not a Q pass, a speed test, or an independent reproduction. Holdout and L remain closed.

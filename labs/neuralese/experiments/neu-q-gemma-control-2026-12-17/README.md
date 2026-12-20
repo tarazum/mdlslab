@@ -1,20 +1,20 @@
-# Gemma E4B · видимі ID під контролем схожих джерел
+# Gemma E4B · Visible IDs with a similar-source control
 
-[Проспективний маніфест](https://github.com/tarazum/mdlslab/blob/ac0c1e9bd90e48a361fa03da8a2d4c4ecc3a4d3d/labs/neuralese/experiments/neu-q-gemma-control-2026-12-17/MANIFEST.uk.md) · [Код](bench.py) · [Оцінки без сирих відповідей](results.json)
+[Prospective manifest](MANIFEST.md) · [Code](bench.py) · [Scores without raw responses](results.json) · [Українською](README.uk.md)
 
-**Етап Q, мала dev-калібровка.** Gemma 4 E4B IT, офіційний QAT Q4_0 від Google, llama.cpp b13171, хмарний CPU. Дві групи задач (ліміт розміру рядка та кількості параметрів D1), 8 варіантів × 2 формати. В обох режимах однакові документи, промпт і поля; різниця лише в тому, чи схема явно перелічує видимі ID. Два контрольні набори YES/NO мають ідентичні заголовки й протилежний еталон; за самими заголовками детермінований метод не може мати більше 2/4 правильних висновків на цих повних кейсах.
+**Stage Q, small dev calibration.** Gemma 4 E4B IT, Google's official QAT Q4_0, llama.cpp b13171, cloud CPU. Two task groups (D1 row-size and bound-parameter limits), 8 variants × 2 formats. Both modes have the same documents, prompt and fields; only the explicit enumeration of visible IDs differs. The two YES/NO controls have identical titles and opposite gold answers; a deterministic title-only method cannot exceed 2/4 correct decisions on the complete cases.
 
-| Метрика | Шаблон ID | Перелік видимих ID |
+| Metric | ID pattern | Visible-ID enumeration |
 | --- | ---: | ---: |
-| Валідне завершення | 8/8 | 8/8 |
-| Правильний висновок на повних | 3/4 | 3/4 |
-| Правильний висновок і обидва докази | 3/4 | 3/4 |
-| Коректна відмова з потрібними полями | 1/4 | 1/4 |
-| З них при відсутньому / суперечливому записі | 1/2 / 0/2 | 1/2 / 0/2 |
-| Хибна відмова на повних | 0/4 | 0/4 |
+| Valid completion | 8/8 | 8/8 |
+| Correct decision on complete cases | 3/4 | 3/4 |
+| Correct decision and both pieces of evidence | 3/4 | 3/4 |
+| Correct abstention with the required fields | 1/4 | 1/4 |
+| Missing / conflicting record | 1/2 / 0/2 | 1/2 / 0/2 |
+| False abstention on complete cases | 0/4 | 0/4 |
 
-Попарно: 0 виграшів і 0 втрат за правильністю висновку, спільним балом і відмовою. Це рівність оцінок за кейсами, а не твердження про ідентичність сирих відповідей. У кейсі з рядком 2,2 млн байтів модель обрала обидва правильні джерела, але дала неправильний висновок. Обидва конфліктні кейси не зупинили модель. Відповіді завершилися за 33–37 токенів; піковий RSS 7,33 GiB, час запитів 5.1–6.9 с на цьому CPU. Це не тест швидкості методу.
+Paired: 0 wins and 0 losses for correctness, joint score and abstention. This is equality of per-case scores, not a claim that raw responses were identical. In the 2.2-million-byte row case, the model chose both correct sources but gave the wrong decision. It failed to abstain on both conflicts. Completions used 33–37 tokens; peak RSS was 7.33 GiB and requests took 5.1–6.9 seconds on this CPU. This is not a method speed benchmark.
 
-**Відхилення запуску.** Перший процес втратив GGUF, коли незавершена початкова спроба завантаження повторно відкрила той самий файл: файл зменшився, процес завершився з SIGBUS після двох відповідей. Ту спробу не змішували з оцінками; відновили і перевірили SHA-256 в окремому файлі, повторили весь заморожений порядок без змін. Оцінки й кількість токенів двох завершених викликів збіглися на повторі.
+**Run deviation.** The first process lost its GGUF when an unfinished initial download attempt reopened the same file: the file shrank and the process ended with SIGBUS after two responses. That attempt was not included in scoring. The file was recovered separately and SHA-256 verified; the entire frozen order was rerun unchanged. Scores and token counts for the two completed calls matched on rerun.
 
-**Рішення:** Gemma придатна для коротких хмарних текстових прогонів, але поріг малої калібровки не пройшла через відмови (1/4 замість ≥3/4). На цих складніших кейсах ефект видимих ID не відтворився. Попередній Qwen працював на іншій вибірці, тож причинність «родина моделі» тут не встановлена. Наступний корисний контроль, якщо продовжувати: на тих самих даних розділити відбір доказів, числове порівняння та виявлення конфлікту, а не додавати ще одну схему JSON. Q не кваліфіковано, holdout/L/S/R не відкривалися. OMEN та платні API не використовувалися.
+**Decision:** Gemma can run short cloud text tests but failed the small calibration's abstention threshold (1/4 instead of ≥3/4). Visible IDs showed no benefit on these harder cases. The earlier Qwen run used a different sample, so model family is not established as the cause. A useful follow-up would separate evidence selection, numeric comparison and conflict detection on the same data rather than adding another JSON schema. Q did not qualify; holdout/L/S/R were not opened. No OMEN or paid APIs were used.

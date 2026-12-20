@@ -1,12 +1,14 @@
 # Neuralese Lab
 
+English is the primary documentation language. Ukrainian supplements: [protocol](EXPERIMENT-PROTOCOL.uk.md), [ledger](EXPERIMENT-LEDGER.uk.md), [glossary](GLOSSARY.uk.md).
+
 ## Status
 
 Research direction opened 2026-12-11. The [NEU-000 cloud CPU smoke test](experiments/neu-000-cache-cpu-2026-12-13/) confirms same-checkpoint KV transport and a positive copy control; the small model was at chance on multiple choice. A [three-role CPU follow-up](experiments/neu-000-three-role-cpu-2026-12-13/) confirms text-to-KV-to-answer parity on a controlled suite, but not two-hop reasoning or an efficiency gain. The [handoff-cost follow-up](experiments/neu-000-handoff-cost-2026-12-13/) compares full local cache costs to a reusable text baseline and models added link latency. A [bounded NEU-001 two-link pilot](experiments/neu-001-two-link-gate-2026-12-13/) checks whether the text baseline responds to counterfactual evidence before testing latent reasoning. A [4B real-document grounding pilot](experiments/neu-001-real-document-gate-2026-12-13/) shows why answer correctness, source coverage, and abstention must be measured separately. Full NEU-001, AVP interoperability and Human Neuralese Proxy remain untested. This is not a universal neural language.
 
-Prospective work now follows the [experiment protocol v1](EXPERIMENT-PROTOCOL.uk.md) and [evidence/deviation ledger](EXPERIMENT-LEDGER.uk.md). The older roadmap below remains historical background; the registered gates and run manifests govern new evaluations.
+Prospective work now follows the [experiment protocol v1](EXPERIMENT-PROTOCOL.md) and [evidence/deviation ledger](EXPERIMENT-LEDGER.md). The older roadmap below remains historical background; the registered gates and run manifests govern new evaluations.
 
-The [Neuralese Lab glossary](GLOSSARY.uk.md) distinguishes text exchange, KV-cache transfer, latent steps, latent handoff, and emergent protocols. Use these terms in new reports.
+The [Neuralese Lab glossary](GLOSSARY.md) distinguishes text exchange, KV-cache transfer, latent steps, latent handoff, and emergent protocols. Use these terms in new reports.
 
 ## Vision
 
