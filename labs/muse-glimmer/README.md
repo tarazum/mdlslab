@@ -41,6 +41,8 @@ Official references:
 
 Start with a GGUF build and llama.cpp. Measure installation friction, model footprint, RAM/VRAM usage, load time, tokens per second, and stability under partial GPU offload.
 
+See the [Glimmer 1.5 preflight](2026-12-20-muse-glimmer-1-5-preflight.md) ([Ukrainian companion](2026-12-20-muse-glimmer-1-5-preflight.uk.md)).
+
 ### MG-002: Quantization sweep
 
 Compare a small set of realistic quantizations under identical prompts and hardware settings. Record speed, memory use, and obvious quality regressions.

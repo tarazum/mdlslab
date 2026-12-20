@@ -1,5 +1,7 @@
 # Muse Glimmer 1.5: чи варто оновити MG-001?
 
+[Основна англійська версія](2026-12-20-muse-glimmer-1-5-preflight.md)
+
 Стан на 2026-12-20: документальна перевірка для [MG-001](README.md#planned-experiments); не експеримент і не дозвіл на запуск.
 
 - **Підтверджено за публічними джерелами:** [Meta](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF) опублікувала GGUF 30B під Apache-2.0. [Ollama](https://ollama.com/library/muse-glimmer-1.5/tags) для `30b-q4_K` вказує розмір 19 GB і заявлений контекст до 1M. Розмір пакета не дорівнює піковій пам'яті.

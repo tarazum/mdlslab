@@ -17,6 +17,8 @@ The lab is intentionally heterogeneous. A forecasting foundation model, a local 
 | [CLI-Anything](labs/cli-anything/) | Agent tooling and CLI-based software control | Planned |
 | [Colibri](labs/colibri/) | Existing public playground | External lab |
 | [Mamba](labs/mamba/) | Existing public playground | External lab |
+| [SC-001: Superconducting cable cooling](labs/superconductivity/experiments/SC-001/) | Reproduce a published DC cooling model and evaluate its power requirements | Numerical reproduction; system comparison pending |
+| [Self-model](labs/self-model/) | Calibration of models' predictions of their own errors | Cross-family protocol; strong-model access pending |
 | [Neuralese Lab](labs/neuralese/) | Latent agent communication, protocol interoperability, Human Neuralese Proxy and offline BCI research | Proposed; NEU-000 source and feasibility review pending |
 
 ## Principles
@@ -34,6 +36,10 @@ See [Architecture](docs/architecture.md) for the repository model, experiment co
 ## Shared tooling
 
 - [Agent resource coordination](shared/tooling/agent-resource-coordination/) — binding protocol + `lock.py` for concurrent agents sharing one machine's GPU/downloads; enforcement research tracked there.
+
+## Documentation language
+
+English is the canonical language for lab documentation. Ukrainian `.uk.md` files are companion versions; indexes link to English first. Historical source records and frozen protocols remain available in their original language.
 
 ## Public repository
 
