@@ -1,5 +1,7 @@
 # Continuity (Project C)
 
+[English reading guide](docs/ENGLISH-READING-GUIDE.md) for the principal protocols, results, and historical Ukrainian or bilingual supplements. The guide summarizes these source records; original documents and pinned evidence remain authoritative and unchanged.
+
 **Status:** Autonomous arc COMPLETE (2026-10-02); confirmatory result **owner-accepted 2026-10-04 with caveats** (decisions in `docs/ROADMAP.md`). P0 + P1a complete (arms A–E, `docs/SIZING.md`), CONT-002 mechanics smoke 5/5 (`results/CONT-000/cont002-mechanics-20261001-225738/`). CONT-001 exploratory complete: overall per-seed pass rate A 0.200 / B 0.700 / C–E 0.800 (`results/CONT-001-exploratory/cont001-exploratory-20261002-000048/cross-arm-table.md`). CONT-001 confirmatory executed per the frozen pre-registration (`docs/EVALUATION-PREP.md` @ `a845fc5`, review GO in `docs/PR-REVIEW.md`): primary contrast RM(E)−RM(A) = +0.3333, 95% CI [0.0, 0.75] — CI does not exclude 0 → **no confirmatory difference established**; delayed_recall secondary E−A = +1.000 CI [1.0, 1.0]; accepted per the external Fable review (`docs/REVIEW-FABLE.md`). Next: CONT-005 arc, gated on suite v3 + protocol amendments.
 
 ## Purpose

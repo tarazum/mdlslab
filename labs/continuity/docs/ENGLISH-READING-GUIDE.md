@@ -1,0 +1,33 @@
+# Continuity Lab: English reading guide
+
+This guide is a navigation and interpretation aid, not a new protocol, result, or authorization to resume a stopped run. English is the primary language for new documentation. The descriptions below are English summaries, not full translations. Historical Ukrainian and bilingual briefs, raw reviews, and gates are retained as supplementary source records. Read the original frozen artifacts for exact decisions, wording, hashes, and provenance.
+
+## Start with the English protocols and result records
+
+- [Lab overview](../README.md) distinguishes realized results from plans. [Results digest](RESULTS-DIGEST-2026-10.md) is the cross-experiment view; chronological amendments and their supporting records are in the mixed-language [roadmap](ROADMAP.md) and [journal](../LOG.md).
+- **CONT-001: does continuity help?** The [confirmatory result](../results/CONT-001-confirmatory/cont001-confirmatory-20261002-005711/results-summary.md) did not establish the primary E−A difference. A positive delayed-recall secondary outcome does not override that decision. The [external review](REVIEW-FABLE.md) is a historical source for caveats and suggestions.
+- **CONT-002: persistence across model/state conditions.** The [independent pre-registration review](PR-REVIEW-CONT002.md) checked measurement and exposed a timing ambiguity. The [frozen gate](GATE-CONT002.md) is GO-with-conditions; its blocking deterministic guard was fixed and verified before inference. These are acceptance records, not a result.
+- **CONT-005: does source annotation improve memory reliability?** The [cycle 1 English brief](OWNER-BRIEF-CONT005-CONFIRMATORY.md) reports no established primary T0−T2 difference (−0.100, 95% CI [−0.283, 0]). The [cycle 2 Ukrainian brief](OWNER-BRIEF-CONT005-C2-CONFIRMATORY.md) reports no established T0−T1 difference (−0.017, 95% CI [−0.167, 0.100]); that interval excludes the registered ±0.25 target, not all smaller effects.
+- **CONT-006: does lesson extraction transfer?** Start with the [V2A registered result](../results/CONT-006-CONFIRMATORY/cont006-c-20261010-144817/results-summary-cont006.json) and [historical owner brief](OWNER-BRIEF-CONT006-V2A-CONFIRMATORY.md). The worker-lessons primary contrast R2−R0, −0.067 (95% CI [−0.133, 0]), did not establish improvement; the gold-lessons secondary contrast R3−R0 was −0.105 (95% CI [−0.190, −0.029]) in that design. Neither result establishes a universal property of lessons.
+- **CONT-006 follow-ups.** The [corrected-delivery results](RESULTS-CONT006-DELIVERY-DIAG.md) are consistent with partial recovery for gold lessons, not worker lessons ([Ukrainian brief](OWNER-BRIEF-CONT006-DELIVERY-DIAG.md)). The [capacity × content diagnostic](RESULTS-CONT006-CAPACITY-CONTENT.md) compares a stronger model and 8B model under the same blocks; the stronger model's 56/56 ceiling on the harm subset does not establish benefit ([Ukrainian brief](OWNER-BRIEF-CONT006-CAPACITY-CONTENT.md)). The English [stage-2 pre-registration](PREREG-CONT006-STAGE2.md) and [stop record](../results/CONT-006-STAGE2/cont006-s2-20261011-120000/STOP-OUT-OF-BAND.md) describe a pre-registered calibration stop, not a tested primary effect. See the separate English [PLT pre-registration](PREREG-CONT006-PLT.md) for the subsequent procedural-lesson design; a pre-registration is not an execution result.
+
+## Gate decisions: read in run order
+
+| Historical source | What it records |
+| --- | --- |
+| [CONT-005 pre-registration (v2)](PR-REVIEW-v2.md), [gate v2](GATE-V2.md) | The review covers measurability, guessing bounds and holdout controls. The gate was GO with an executor obligation to rerun two zero-inference checks; reviewer execution was sandbox-blocked. |
+| [CONT-005 pre-registration (v3)](PR-REVIEW-v3.md), [pilot gate v3A](GATE-V3A.md), [confirmatory gate v3B](GATE-V3B.md) | Frozen pilot and confirmatory handling, including missing primary arm-seeds, no substitution or re-draws, and which digest checks were direct rather than chained. A gate GO is not a positive experiment result. |
+| [CONT-006 V2 calibration brief](OWNER-BRIEF-CONT006-V2-CAL-STOP.md), [V2A calibration brief](OWNER-BRIEF-CONT006-V2A-CAL-STOP.md) | Two calibration stop points. Neither stop tests the transfer hypothesis. |
+| [CONT-006 V2A pilot gate](OWNER-BRIEF-CONT006-V2A-PILOT-GATE.md), [amendment A.11](EVALUATION-PREP-CONT006-V2-A11.md) | The frozen analyzer returned NO-GO: the proposed helpful lesson worsened output formatting and R1 encountered context pressure. The documented override and removal of R1 from confirmatory analysis do not retroactively turn the pilot into a pass. |
+
+## Reviews and work records: source supplements, not controlling specifications
+
+| Historical source(s) | Why to read them |
+| --- | --- |
+| [CONT-005 post-result review](REVIEW-FABLE-RESULTS.md) | Independent interpretation of the confirmatory run and what it rules out or leaves ambiguous. |
+| [CONT-006 concept review](REVIEW-CONT006-PROPOSAL.md), [pre-registration review](PR-REVIEW-CONT006.md) | Initial threats to validity and the subsequent design's measurement, contamination and reproducibility checks. |
+| [CONT-006 post-invalidation review](REVIEW-FABLE-CONT006.md), [V2 package review](REVIEW-FABLE-CONT006-V2.md), [A.8 review](REVIEW-CONT006-A8.md) | Documents configuration/implementation gaps, what was required pre-freeze, and which amendments were folded. |
+| [V2A post-verdict audit](AUDIT-CONT006-V2A-POSTVERDICT.md), [Astra review](REVIEW-ASTRA-CONT006-V2A.md), [review prompt](./_astra_prompt.md) | Separates the frozen transfer verdict from hypotheses about delivery, retained state and lesson content. The prompt is process provenance, not evidence by itself. |
+| [PLT design review](REVIEW-OPUS-CONT006-PLT.md), [PLT pre-registration verify-pass](REVIEW-OPUS-CONT006-PLT-PREREG.md) | Reviews bootstrap unit, recurrence endpoint, seed semantics and whether the power calculation evaluates the proposed decision rule; use the final English pre-registration for the operative design. |
+| [V2 execution](SESSION-BRIEF-CONT006-V2-EXEC.md), [delivery diagnostic](SESSION-BRIEF-CONT006-DELIVERY.md), [stage 2](SESSION-BRIEF-CONT006-STAGE2.md), [stage-2 execution addendum](SESSION-BRIEF-CONT006-STAGE2-ADDENDUM.md), [PLT authoring](SESSION-BRIEF-CONT006-PLT-AUTHORING.md) | Historical session boundaries and entry checks. Read their respective pre-registrations and results rather than treating kickoff text as current instructions. |
+| [Owner-brief template](OWNER-BRIEF-TEMPLATE.md) | Mixed-language archival presentation template; no hypothesis, execution decision, or measurement. |
