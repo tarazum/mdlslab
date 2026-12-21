@@ -36,3 +36,7 @@ For R/r₀=2.5 at zero load, setting E by equation (5) gives ΔT=29.26 K and 2.9
 At the same load of 100 W/m, if the target is only Tₗ=275 K, the lower-field branch draws 1.773 kW/m and rejects 1.873 kW/m of heat. This is 48.35% less shell electricity than the maximum-cooling setting, which reaches a different Tₗ; it is not a comparison between two transmission lines. It is the lower input of the two settings found for that target, not a system-wide optimum. Even before adding other costs for this configuration, conventional-line losses at equivalent service would need to exceed 1.77 kW/m for K>1 to remain possible.
 
 **Limits:** The model does not include a real line load, power supplies, contacts, external heat rejection, or core material; K is undetermined. The next comparison should hold delivered power and allowable core temperature fixed across both lines. Reject the configuration if even an optimistic balance cannot give K>1; leave the result open if parameters are missing.
+
+## Follow-up
+
+- [Matched DC service and corridor value](DC-SERVICE-AND-CORRIDOR.md): physical feasibility, a conventional line reference, and a separate lifecycle break-even screen.
