@@ -40,3 +40,4 @@ At the same load of 100 W/m, if the target is only Tₗ=275 K, the lower-field b
 ## Follow-up
 
 - [Matched DC service and corridor value](DC-SERVICE-AND-CORRIDOR.md): physical feasibility, a conventional line reference, and a separate lifecycle break-even screen.
+- [Current-coupled net cooling](CURRENT-COUPLING.md): additional DC model checks and the next physical test, before site economics.
